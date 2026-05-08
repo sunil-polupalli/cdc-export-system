@@ -59,7 +59,7 @@ A production-ready, containerized **Change Data Capture (CDC)** data export serv
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/sunil-polupalli/cdc-export-system.git
 cd cdc-export-system
 
 # 2. Copy environment template
